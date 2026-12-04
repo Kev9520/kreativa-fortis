@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Producto | Kreativa</title>
+    <meta name="description" content="Detalles, precio y acabados del producto de Kreativa que elegiste.">
+    <meta name="author" content="Kevin Velez Borges">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="psf.css">
+</head>
+
+<body>
+
+<!-- Encabezado: logo, título y menú -->
+<header class="header" id="top">
+        <div class="marca"><img src="images/Kreativa-logo.png" alt="Logo de Kreativa" title="Logo de Kreativa" width="150" class="logo"><p class="titulo-sitio">Kreativa</p></div>
+        <!-- Menú principal -->
+        <nav class="menu">
+            <a href="index.html">Inicio</a>
+            <a href="products.html">Productos</a>
+            <a href="personaliza.html">Personaliza</a>
+            <a href="about.html">Sobre Nosotros</a>
+            <a href="encuesta.html">Encuesta</a>
+            <a href="finaliza-pedido.html" class="menu-carrito">Carrito <span class="carrito-contador" id="carritoContador" hidden>0</span></a>
+        </nav>
+</header>
+
+<!-- Contenido principal -->
+<main class="detalle-producto">
+
+    <a href="products.html" class="detalle-volver">← Volver a productos</a>
+
+    <div class="detalle-contenido" id="detalleContenido">
+
+        <div class="detalle-foto">
+            <figure><img id="detalleFoto" src="images/Kreativa-logo.png" alt="" title="" width="600"><figcaption>Imagen: propiedad de Kreativa © 2026</figcaption></figure>
+        </div>
+
+        <div class="detalle-info">
+            <h1 id="detalleNombre">Producto</h1>
+            <p class="detalle-precio" id="detallePrecio"></p>
+            <p class="detalle-descripcion" id="detalleDescripcion"></p>
+            <ul class="detalle-lista" id="detalleLista"></ul>
+
+            <div class="detalle-compra">
+                <div class="cantidad">
+                    <button type="button" id="menos" aria-label="Disminuir cantidad">−</button>
+                    <span id="cantidadProducto">1</span>
+                    <button type="button" id="mas" aria-label="Aumentar cantidad">+</button>
+                </div>
+                <button type="button" class="boton boton-lleno" id="agregarCarrito">Agregar al carrito</button>
+            </div>
+            <button type="button" class="boton boton-contorno boton-ancho" id="comprarAhora">Comprar ahora</button>
+
+            <p class="detalle-mensaje" id="mensajeAgregado" hidden>✓ Agregado al carrito. <a href="finaliza-pedido.html">Ver carrito</a></p>
+
+            <p class="detalle-personalizar">¿Lo quieres con tu propio diseño? <a href="personaliza.html">Personalízalo aquí</a></p>
+        </div>
+
+    </div>
+
+    <div class="carrito-vacio" id="noEncontrado" hidden>
+        <p>No encontramos ese producto.</p>
+        <a href="products.html" class="boton boton-lleno">Ver todos los productos</a>
+    </div>
+
+</main>
+
+<!-- Referencias de la página -->
+<section class="referencias">
+    <h2>Referencias</h2>
+    <ul>
+        <li>Textos: contenido original de Kreativa. Página desarrollada por Kevin Velez Borges.</li>
+        <li>Imágenes y logo: fotografías y diseños propios de Kreativa (Keila), © 2026. Los nombres y logos que aparecen en algunas portadas pertenecen a sus respectivos dueños.</li>
+        <li>Tipografía: Poppins, de <a href="https://fonts.google.com/specimen/Poppins">Google Fonts</a>.</li>
+    </ul>
+</section>
+
+<!-- Pie de página: derechos, autor, institución y correo -->
+<footer>
+    <div class="footer-contenido">
+        <div class="footer-marca">
+            <img src="images/Kreativa-logo.png" alt="Logo de Kreativa" title="Logo de Kreativa" width="60" class="footer-logo">
+            <div class="footer-marca-texto">
+                <h3>Kreativa</h3>
+                <p>Tus ideas, nuestra inspiración.</p>
+            </div>
+        </div>
+        <div class="footer-links">
+            <a href="about.html">Sobre Nosotros</a>
+            <a href="mailto:kevin9520@interfajardo.edu">Contacto</a>
+            <a href="#top">Volver arriba</a>
+        </div>
+    </div>
+    <p class="footer-copy">&copy; 2026 Kevin Velez Borges. Todos los derechos reservados.</p>
+    <p class="footer-autor">Universidad Interamericana de Puerto Rico, Recinto de Fajardo – COMP 2051 – <a href="mailto:kevin9520@interfajardo.edu">kevin9520@interfajardo.edu</a></p>
+</footer>
+
+<!-- Scripts -->
+<script src="carrito.js"></script>
+<script src="producto.js"></script>
+</body>
+</html>

@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Encuesta | Kreativa</title>
+    <meta name="description" content="Responde la encuesta de Kreativa y cuéntanos qué agendas y libretas te gustaría ver.">
+    <meta name="author" content="Kevin Velez Borges">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="psf.css">
+</head>
+
+<body>
+    
+<!-- Encabezado: logo, título y menú -->
+<header class="header" id="top">
+        <div class="marca"><img src="images/Kreativa-logo.png" alt="Logo de Kreativa" title="Logo de Kreativa" width="150" class="logo"><p class="titulo-sitio">Kreativa</p></div>
+        <!-- Menú principal -->
+        <nav class="menu">
+            <a href="index.html">Inicio</a>
+            <a href="products.html">Productos</a>
+            <a href="personaliza.html">Personaliza</a>
+            <a href="about.html">Sobre Nosotros</a>
+            <a href="encuesta.html">Encuesta</a>
+            <a href="finaliza-pedido.html" class="menu-carrito">Carrito <span class="carrito-contador" id="carritoContador" hidden>0</span></a>
+        </nav>
+</header>
+
+<!-- Contenido principal -->
+<main class="encuesta">
+
+    <!-- Sección: encuesta-titulo -->
+<section class="encuesta-titulo">
+        <h1>Encuesta Kreativa</h1>
+        <p>Cuéntanos qué te gusta y ayúdanos a crear libretas y agendas hechas para ti. Los campos con * son obligatorios.</p>
+    </section>
+
+    <form id="formEncuesta" novalidate>
+
+        <!-- Sección: tarjeta-pedido -->
+<section class="tarjeta-pedido">
+            <h2>1. Sobre ti</h2>
+            <div class="formulario-cuerpo">
+                <div class="campos-fila">
+                    <div class="campo">
+                        <label for="nombreCompleto">Nombre completo *</label>
+                        <input type="text" id="nombreCompleto" name="nombreCompleto" autocomplete="name">
+                        <p class="campo-error" id="error-nombreCompleto" hidden></p>
+                    </div>
+                    <div class="campo">
+                        <label for="correoEncuesta">Correo electrónico *</label>
+                        <input type="email" id="correoEncuesta" name="correoEncuesta" autocomplete="email">
+                        <p class="campo-error" id="error-correoEncuesta" hidden></p>
+                    </div>
+                </div>
+
+                <div class="campos-fila">
+                    <div class="campo">
+                        <label for="telefonoEncuesta">Teléfono (opcional)</label>
+                        <input type="tel" id="telefonoEncuesta" name="telefonoEncuesta" placeholder="787 555 1234" autocomplete="tel">
+                        <p class="campo-error" id="error-telefonoEncuesta" hidden></p>
+                    </div>
+                    <div class="campo">
+                        <label for="fechaPedido">¿Para qué fecha necesitas tu pedido? (opcional)</label>
+                        <input type="date" id="fechaPedido" name="fechaPedido">
+                        <p class="campo-error" id="error-fechaPedido" hidden></p>
+                    </div>
+                </div>
+
+                <div class="campo">
+                    <label for="conocio">¿Cómo conociste Kreativa? (opcional)</label>
+                    <input type="text" id="conocio" name="conocio" list="listaConocio" placeholder="Escribe o elige una opción">
+                    <datalist id="listaConocio">
+                        <option value="Instagram"></option>
+                        <option value="Facebook"></option>
+                        <option value="Un familiar o amistad"></option>
+                        <option value="Un evento"></option>
+                    </datalist>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sección: tarjeta-pedido -->
+<section class="tarjeta-pedido">
+            <h2>2. Tus preferencias</h2>
+            <div class="formulario-cuerpo">
+                <div class="campos-fila">
+                    <div class="campo">
+                        <label for="producto">Producto que más te interesa *</label>
+                        <select id="producto" name="producto">
+                            <option value="">Elige una opción</option>
+                            <option value="agenda">Agenda</option>
+                            <option value="agenda-negocio">Agenda de negocio</option>
+                            <option value="libreta">Libreta</option>
+                            <option value="libreta-hilo">Libreta de hilo</option>
+                            <option value="planner">Wedding planner</option>
+                        </select>
+                        <p class="campo-error" id="error-producto" hidden></p>
+                    </div>
+                    <div class="campo">
+                        <label for="cantidad">¿Cuántos artículos piensas pedir? *</label>
+                        <input type="number" id="cantidad" name="cantidad" min="1" max="50" value="1">
+                        <p class="campo-error" id="error-cantidad" hidden></p>
+                    </div>
+                </div>
+
+                <fieldset class="campo grupo">
+                    <legend>¿Qué tipo de cliente eres? *</legend>
+                    <div class="opciones">
+                        <label class="opcion-linea"><input type="radio" name="cliente" value="primera-vez"> Primera vez</label>
+                        <label class="opcion-linea"><input type="radio" name="cliente" value="frecuente"> Cliente frecuente</label>
+                        <label class="opcion-linea"><input type="radio" name="cliente" value="regalo"> Es un regalo</label>
+                    </div>
+                    <p class="campo-error" id="error-cliente" hidden></p>
+                </fieldset>
+
+                <fieldset class="campo grupo">
+                    <legend>¿Qué detalles te gustan? (puedes elegir varios)</legend>
+                    <div class="opciones">
+                        <label class="opcion-linea"><input type="checkbox" name="extras" value="espiral-dorado"> Espiral dorado</label>
+                        <label class="opcion-linea"><input type="checkbox" name="extras" value="banda-elastica"> Banda elástica</label>
+                        <label class="opcion-linea"><input type="checkbox" name="extras" value="esquineros"> Esquineros metálicos</label>
+                        <label class="opcion-linea"><input type="checkbox" name="extras" value="holografico"> Portada holográfica</label>
+                        <label class="opcion-linea"><input type="checkbox" name="extras" value="nombre"> Nombre personalizado</label>
+                    </div>
+                </fieldset>
+
+                <div class="campos-fila">
+                    <div class="campo">
+                        <label for="colorFavorito">Tu color favorito</label>
+                        <input type="color" id="colorFavorito" name="colorFavorito" value="#cf4a80">
+                    </div>
+                    <div class="campo">
+                        <label for="presupuesto">Presupuesto: <span id="valorPresupuesto">$30</span></label>
+                        <input type="range" id="presupuesto" name="presupuesto" min="10" max="60" step="5" value="30">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sección: tarjeta-pedido -->
+<section class="tarjeta-pedido">
+            <h2>3. Tu opinión</h2>
+            <div class="formulario-cuerpo">
+                <fieldset class="campo grupo">
+                    <legend>¿Qué tan satisfecho/a estás con nuestro sitio? (1 = poco, 5 = mucho) *</legend>
+                    <div class="opciones">
+                        <label class="opcion-linea"><input type="radio" name="satisfaccion" value="1"> 1</label>
+                        <label class="opcion-linea"><input type="radio" name="satisfaccion" value="2"> 2</label>
+                        <label class="opcion-linea"><input type="radio" name="satisfaccion" value="3"> 3</label>
+                        <label class="opcion-linea"><input type="radio" name="satisfaccion" value="4"> 4</label>
+                        <label class="opcion-linea"><input type="radio" name="satisfaccion" value="5"> 5</label>
+                    </div>
+                    <p class="campo-error" id="error-satisfaccion" hidden></p>
+                </fieldset>
+
+                <div class="campo">
+                    <label for="comentarios">Comentarios o ideas de diseño (opcional)</label>
+                    <textarea id="comentarios" name="comentarios" rows="4" maxlength="300" placeholder="Ej. Me gustaría una portada con flores y mi nombre"></textarea>
+                    <p class="contador" id="contadorComentarios">0 / 300</p>
+                </div>
+
+                <div class="campo">
+                    <label class="opcion-linea"><input type="checkbox" id="acepta" name="acepta"> Acepto que Kreativa me contacte con novedades *</label>
+                    <p class="campo-error" id="error-acepta" hidden></p>
+                </div>
+            </div>
+            <div class="formulario-botones">
+                <button type="reset" class="boton">Borrar todo</button>
+                <button type="submit" class="boton boton-lleno">Enviar encuesta</button>
+            </div>
+        </section>
+
+    </form>
+
+    <section class="tarjeta-pedido mensaje-exito" id="mensajeExito" hidden>
+        <h2>¡Gracias por responder!</h2>
+        <div class="formulario-cuerpo">
+            <p>Recibimos tus respuestas. Esta es una simulación: los datos no se envían a ningún servidor.</p>
+            <ul id="resumenEncuesta"></ul>
+            <a href="products.html" class="boton boton-lleno">Ver productos</a>
+        </div>
+    </section>
+
+</main>
+
+<!-- Referencias de la página -->
+<section class="referencias">
+    <h2>Referencias</h2>
+    <ul>
+        <li>Textos: contenido original de Kreativa. Página desarrollada por Kevin Velez Borges.</li>
+        <li>Imágenes y logo: fotografías y diseños propios de Kreativa (Keila), © 2026. Los nombres y logos que aparecen en algunas portadas pertenecen a sus respectivos dueños.</li>
+        <li>Tipografía: Poppins, de <a href="https://fonts.google.com/specimen/Poppins">Google Fonts</a>.</li>
+    </ul>
+</section>
+
+<!-- Pie de página: derechos, autor, institución y correo -->
+<footer>
+    <div class="footer-contenido">
+        <div class="footer-marca">
+            <img src="images/Kreativa-logo.png" alt="Logo de Kreativa" title="Logo de Kreativa" width="60" class="footer-logo">
+            <div class="footer-marca-texto">
+                <h3>Kreativa</h3>
+                <p>Tus ideas, nuestra inspiración.</p>
+            </div>
+        </div>
+        <div class="footer-links">
+            <a href="about.html">Sobre Nosotros</a>
+            <a href="mailto:kevin9520@interfajardo.edu">Contacto</a>
+            <a href="#top">Volver arriba</a>
+        </div>
+    </div>
+    <p class="footer-copy">&copy; 2026 Kevin Velez Borges. Todos los derechos reservados.</p>
+    <p class="footer-autor">Universidad Interamericana de Puerto Rico, Recinto de Fajardo – COMP 2051 – <a href="mailto:kevin9520@interfajardo.edu">kevin9520@interfajardo.edu</a></p>
+</footer>
+
+<!-- Scripts -->
+<script src="carrito.js"></script>
+<script src="encuesta.js"></script>
+</body>
+</html>

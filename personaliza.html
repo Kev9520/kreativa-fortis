@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Personaliza tu libreta | Kreativa</title>
+    <meta name="description" content="Diseña tu propia libreta: elige portada, colores y el nombre que quieres en ella.">
+    <meta name="author" content="Kevin Velez Borges">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&family=Dancing+Script:wght@600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="psf.css">
+</head>
+
+<body>
+
+<!-- Encabezado: logo, título y menú -->
+<header class="header" id="top">
+        <div class="marca"><img src="images/Kreativa-logo.png" alt="Logo de Kreativa" title="Logo de Kreativa" width="150" class="logo"><p class="titulo-sitio">Kreativa</p></div>
+        <!-- Menú principal -->
+        <nav class="menu">
+            <a href="index.html">Inicio</a>
+            <a href="products.html">Productos</a>
+            <a href="personaliza.html">Personaliza</a>
+            <a href="about.html">Sobre Nosotros</a>
+            <a href="encuesta.html">Encuesta</a>
+            <a href="finaliza-pedido.html" class="menu-carrito">Carrito <span class="carrito-contador" id="carritoContador" hidden>0</span></a>
+        </nav>
+</header>
+
+<!-- Contenido principal -->
+<main class="personalizar">
+
+    <div class="personalizar-titulo">
+        <h1>Personaliza tu libreta</h1>
+        <p>Hazla única, elige los detalles a tu gusto ♡</p>
+    </div>
+
+    <div class="personalizar-contenido">
+
+        <!-- Vista previa de la libreta -->
+<div class="personalizar-vista">
+            <div class="libreta">
+                <div class="libreta-espiral" id="espiral">
+                    <span class="anillo"></span>
+                    <span class="anillo"></span>
+                    <span class="anillo"></span>
+                    <span class="anillo"></span>
+                    <span class="anillo"></span>
+                    <span class="anillo"></span>
+                    <span class="anillo"></span>
+                    <span class="anillo"></span>
+                    <span class="anillo"></span>
+                    <span class="anillo"></span>
+                </div>
+                <div class="libreta-portada portada-gingham" id="portada">
+                    <p class="libreta-nombre" id="nombrePreview">Mi Libreta ♡</p>
+                </div>
+            </div>
+            <p class="precio" id="precio">$24.99</p>
+            <button type="button" class="boton boton-lleno boton-ancho" id="agregar">Agregar al carrito</button>
+        </div>
+
+        <!-- Sección: personalizar-opciones -->
+<section class="personalizar-opciones">
+
+            <div class="opcion">
+                <h2><span class="numero">1</span> Elige la portada</h2>
+                <div class="portadas">
+                    <button type="button" class="portada-opcion portada-gingham activo" data-portada="portada-gingham" data-nombre="Gingham rosa" aria-label="Gingham rosa"></button>
+                    <button type="button" class="portada-opcion portada-lunares" data-portada="portada-lunares" data-nombre="Lunares lila" aria-label="Lunares lila"></button>
+                    <button type="button" class="portada-opcion portada-rayas" data-portada="portada-rayas" data-nombre="Rayas durazno" aria-label="Rayas durazno"></button>
+                    <button type="button" class="portada-opcion portada-degradado" data-portada="portada-degradado" data-nombre="Degradado" aria-label="Degradado"></button>
+                </div>
+            </div>
+
+            <div class="opcion">
+                <h2><span class="numero">2</span> Color del espiral</h2>
+                <div class="colores">
+                    <button type="button" class="color-opcion activo" style="background-color: #d9a441;" data-nombre="Dorado" aria-label="Dorado"></button>
+                    <button type="button" class="color-opcion" style="background-color: #c0c0c0;" data-nombre="Plateado" aria-label="Plateado"></button>
+                    <button type="button" class="color-opcion" style="background-color: #e8a0b4;" data-nombre="Rosa" aria-label="Rosa"></button>
+                    <button type="button" class="color-opcion" style="background-color: #222222;" data-nombre="Negro" aria-label="Negro"></button>
+                    <button type="button" class="color-opcion" style="background-color: #ffffff;" data-nombre="Blanco" aria-label="Blanco"></button>
+                </div>
+            </div>
+
+            <div class="opcion">
+                <h2><span class="numero">3</span> Agrega tu nombre</h2>
+                <input type="text" id="nombre" maxlength="20" placeholder="Ej. Mi Libreta ♡" aria-label="Nombre para la portada">
+            </div>
+
+            <div class="opcion">
+                <h2><span class="numero">4</span> Extras (opcional)</h2>
+                <label class="extra">
+                    <input type="checkbox" value="Separador de secciones" data-precio="3">
+                    Separador de secciones (+$3.00)
+                </label>
+                <label class="extra">
+                    <input type="checkbox" value="Bolsillo interior" data-precio="2">
+                    Bolsillo interior (+$2.00)
+                </label>
+            </div>
+
+        </section>
+    </div>
+</main>
+
+<!-- Referencias de la página -->
+<section class="referencias">
+    <h2>Referencias</h2>
+    <ul>
+        <li>Textos: contenido original de Kreativa. Página desarrollada por Kevin Velez Borges.</li>
+        <li>Imágenes y logo: fotografías y diseños propios de Kreativa (Keila), © 2026. Los nombres y logos que aparecen en algunas portadas pertenecen a sus respectivos dueños.</li>
+        <li>Tipografía: Poppins, de <a href="https://fonts.google.com/specimen/Poppins">Google Fonts</a>.</li>
+    </ul>
+</section>
+
+<!-- Pie de página: derechos, autor, institución y correo -->
+<footer>
+    <div class="footer-contenido">
+        <div class="footer-marca">
+            <img src="images/Kreativa-logo.png" alt="Logo de Kreativa" title="Logo de Kreativa" width="60" class="footer-logo">
+            <div class="footer-marca-texto">
+                <h3>Kreativa</h3>
+                <p>Tus ideas, nuestra inspiración.</p>
+            </div>
+        </div>
+        <div class="footer-links">
+            <a href="about.html">Sobre Nosotros</a>
+            <a href="mailto:kevin9520@interfajardo.edu">Contacto</a>
+            <a href="#top">Volver arriba</a>
+        </div>
+    </div>
+    <p class="footer-copy">&copy; 2026 Kevin Velez Borges. Todos los derechos reservados.</p>
+    <p class="footer-autor">Universidad Interamericana de Puerto Rico, Recinto de Fajardo – COMP 2051 – <a href="mailto:kevin9520@interfajardo.edu">kevin9520@interfajardo.edu</a></p>
+</footer>
+
+<!-- Scripts -->
+<script src="carrito.js"></script>
+<script src="personaliza.js"></script>
+</body>
+</html>

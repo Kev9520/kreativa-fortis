@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tus datos | Kreativa</title>
+    <meta name="description" content="Escribe tus datos de contacto y envío para completar tu pedido en Kreativa.">
+    <meta name="author" content="Kevin Velez Borges">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&family=Dancing+Script:wght@600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="psf.css">
+</head>
+
+<body>
+
+<!-- Encabezado: logo, título y menú -->
+<header class="header" id="top">
+        <div class="marca"><img src="images/Kreativa-logo.png" alt="Logo de Kreativa" title="Logo de Kreativa" width="150" class="logo"><p class="titulo-sitio">Kreativa</p></div>
+        <!-- Menú principal -->
+        <nav class="menu">
+            <a href="index.html">Inicio</a>
+            <a href="products.html">Productos</a>
+            <a href="personaliza.html">Personaliza</a>
+            <a href="about.html">Sobre Nosotros</a>
+            <a href="encuesta.html">Encuesta</a>
+            <a href="finaliza-pedido.html" class="menu-carrito">Carrito <span class="carrito-contador" id="carritoContador" hidden>0</span></a>
+        </nav>
+</header>
+
+<!-- Contenido principal -->
+<main class="pedido pedido-ancho">
+
+    <h1>Tus datos</h1>
+
+    <ol class="pasos">
+        <li class="paso hecho"><span class="paso-numero">✓</span>Carrito</li>
+        <li class="paso activo"><span class="paso-numero">2</span>Datos</li>
+        <li class="paso"><span class="paso-numero">3</span>Pago</li>
+        <li class="paso"><span class="paso-numero">4</span>Confirmación</li>
+    </ol>
+
+    <div class="checkout-contenido">
+
+        <form class="tarjeta-pedido checkout-principal" id="formDatos">
+            <h2>Datos de contacto y envío</h2>
+            <div class="formulario-cuerpo">
+
+                <div class="campos-fila">
+                    <div class="campo">
+                        <label for="nombre">Nombre</label>
+                        <input type="text" id="nombre" name="nombre" required autocomplete="given-name">
+                    </div>
+                    <div class="campo">
+                        <label for="apellido">Apellido</label>
+                        <input type="text" id="apellido" name="apellido" required autocomplete="family-name">
+                    </div>
+                </div>
+
+                <div class="campos-fila">
+                    <div class="campo">
+                        <label for="correo">Correo electrónico</label>
+                        <input type="email" id="correo" name="correo" required autocomplete="email">
+                    </div>
+                    <div class="campo">
+                        <label for="telefono">Teléfono</label>
+                        <input type="tel" id="telefono" name="telefono" required pattern="[0-9 \-]{7,15}" title="Usa solo números, espacios o guiones. Ejemplo: 555 123 4567" autocomplete="tel">
+                    </div>
+                </div>
+
+                <div class="campo">
+                    <label for="direccion">Dirección</label>
+                    <input type="text" id="direccion" name="direccion" required autocomplete="address-line1">
+                </div>
+
+                <div class="campo">
+                    <label for="direccion2">Apartamento, urbanización (opcional)</label>
+                    <input type="text" id="direccion2" name="direccion2" autocomplete="address-line2">
+                </div>
+
+                <div class="campos-fila">
+                    <div class="campo">
+                        <label for="ciudad">Ciudad</label>
+                        <input type="text" id="ciudad" name="ciudad" required autocomplete="address-level2">
+                    </div>
+                    <div class="campo">
+                        <label for="estado">Estado o territorio</label>
+                        <input type="text" id="estado" name="estado" required autocomplete="address-level1">
+                    </div>
+                    <div class="campo">
+                        <label for="zip">Código postal</label>
+                        <input type="text" id="zip" name="zip" required pattern="[0-9]{5}" maxlength="5" inputmode="numeric" title="Escribe 5 números" autocomplete="postal-code">
+                    </div>
+                </div>
+
+                <div class="campo">
+                    <label for="notas">Notas para tu pedido (opcional)</label>
+                    <textarea id="notas" name="notas" rows="3" placeholder="Ej. Quiero la portada en tonos rosa"></textarea>
+                </div>
+
+            </div>
+            <div class="formulario-botones">
+                <a href="finaliza-pedido.html" class="boton">← Volver al carrito</a>
+                <button type="submit" class="boton boton-lleno">Continuar al pago</button>
+            </div>
+        </form>
+
+        <aside class="tarjeta-pedido checkout-resumen">
+            <h2>Tu pedido</h2>
+            <div id="resumenItems"></div>
+            <div class="resumen-fila">
+                <span>Subtotal</span>
+                <span id="subtotal">$0.00</span>
+            </div>
+            <div class="resumen-fila">
+                <span>Envío</span>
+                <span id="envio">$0.00</span>
+            </div>
+            <div class="resumen-fila resumen-total">
+                <span>Total</span>
+                <span id="total">$0.00</span>
+            </div>
+        </aside>
+
+    </div>
+</main>
+
+<!-- Referencias de la página -->
+<section class="referencias">
+    <h2>Referencias</h2>
+    <ul>
+        <li>Textos: contenido original de Kreativa. Página desarrollada por Kevin Velez Borges.</li>
+        <li>Imágenes y logo: fotografías y diseños propios de Kreativa (Keila), © 2026. Los nombres y logos que aparecen en algunas portadas pertenecen a sus respectivos dueños.</li>
+        <li>Tipografía: Poppins, de <a href="https://fonts.google.com/specimen/Poppins">Google Fonts</a>.</li>
+    </ul>
+</section>
+
+<!-- Pie de página: derechos, autor, institución y correo -->
+<footer>
+    <div class="footer-contenido">
+        <div class="footer-marca">
+            <img src="images/Kreativa-logo.png" alt="Logo de Kreativa" title="Logo de Kreativa" width="60" class="footer-logo">
+            <div class="footer-marca-texto">
+                <h3>Kreativa</h3>
+                <p>Tus ideas, nuestra inspiración.</p>
+            </div>
+        </div>
+        <div class="footer-links">
+            <a href="about.html">Sobre Nosotros</a>
+            <a href="mailto:kevin9520@interfajardo.edu">Contacto</a>
+            <a href="#top">Volver arriba</a>
+        </div>
+    </div>
+    <p class="footer-copy">&copy; 2026 Kevin Velez Borges. Todos los derechos reservados.</p>
+    <p class="footer-autor">Universidad Interamericana de Puerto Rico, Recinto de Fajardo – COMP 2051 – <a href="mailto:kevin9520@interfajardo.edu">kevin9520@interfajardo.edu</a></p>
+</footer>
+
+<!-- Scripts -->
+<script src="carrito.js"></script>
+<script src="datos.js"></script>
+</body>
+</html>

@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pedido confirmado | Kreativa</title>
+    <meta name="description" content="Tu pedido en Kreativa fue confirmado. Gracias por tu compra.">
+    <meta name="author" content="Kevin Velez Borges">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&family=Dancing+Script:wght@600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="psf.css">
+</head>
+
+<body>
+
+<!-- Encabezado: logo, título y menú -->
+<header class="header" id="top">
+        <div class="marca"><img src="images/Kreativa-logo.png" alt="Logo de Kreativa" title="Logo de Kreativa" width="150" class="logo"><p class="titulo-sitio">Kreativa</p></div>
+        <!-- Menú principal -->
+        <nav class="menu">
+            <a href="index.html">Inicio</a>
+            <a href="products.html">Productos</a>
+            <a href="personaliza.html">Personaliza</a>
+            <a href="about.html">Sobre Nosotros</a>
+            <a href="encuesta.html">Encuesta</a>
+            <a href="finaliza-pedido.html" class="menu-carrito">Carrito <span class="carrito-contador" id="carritoContador" hidden>0</span></a>
+        </nav>
+</header>
+
+<!-- Contenido principal -->
+<main class="pedido">
+
+    <ol class="pasos">
+        <li class="paso hecho"><span class="paso-numero">✓</span>Carrito</li>
+        <li class="paso hecho"><span class="paso-numero">✓</span>Datos</li>
+        <li class="paso hecho"><span class="paso-numero">✓</span>Pago</li>
+        <li class="paso activo"><span class="paso-numero">4</span>Confirmación</li>
+    </ol>
+
+    <div class="carrito-vacio" id="sinPedido" hidden>
+        <p>Todavía no hay ningún pedido reciente.</p>
+        <a href="products.html" class="boton boton-lleno">Ver productos</a>
+    </div>
+
+    <div id="confirmacionContenido">
+
+        <div class="confirmacion-encabezado">
+            <div class="confirmacion-check">✓</div>
+            <h1>¡Gracias por tu compra!</h1>
+            <p id="mensajeGracias"></p>
+            <p class="numero-pedido" id="numeroPedido"></p>
+        </div>
+
+        <!-- Sección: tarjeta-pedido -->
+<section class="tarjeta-pedido">
+            <h2>Resumen del pedido</h2>
+            <div id="resumenItems"></div>
+            <div class="resumen-fila">
+                <span>Subtotal</span>
+                <span id="subtotal">$0.00</span>
+            </div>
+            <div class="resumen-fila">
+                <span>Envío</span>
+                <span id="envio">$0.00</span>
+            </div>
+            <div class="resumen-fila resumen-total">
+                <span>Total</span>
+                <span id="total">$0.00</span>
+            </div>
+        </section>
+
+        <!-- Sección: tarjeta-pedido -->
+<section class="tarjeta-pedido">
+            <h2>Envío y pago</h2>
+            <div class="formulario-cuerpo" id="datosFinales"></div>
+        </section>
+
+        <div class="botones-final">
+            <a href="products.html" class="boton boton-lleno">Seguir comprando</a>
+            <a href="index.html" class="boton">Volver al inicio</a>
+        </div>
+
+        <p class="nota-simulacion">Esto es una simulación de compra: no se procesó ningún pago ni se enviará ningún producto.</p>
+
+    </div>
+
+</main>
+
+<!-- Referencias de la página -->
+<section class="referencias">
+    <h2>Referencias</h2>
+    <ul>
+        <li>Textos: contenido original de Kreativa. Página desarrollada por Kevin Velez Borges.</li>
+        <li>Imágenes y logo: fotografías y diseños propios de Kreativa (Keila), © 2026. Los nombres y logos que aparecen en algunas portadas pertenecen a sus respectivos dueños.</li>
+        <li>Tipografía: Poppins, de <a href="https://fonts.google.com/specimen/Poppins">Google Fonts</a>.</li>
+    </ul>
+</section>
+
+<!-- Pie de página: derechos, autor, institución y correo -->
+<footer>
+    <div class="footer-contenido">
+        <div class="footer-marca">
+            <img src="images/Kreativa-logo.png" alt="Logo de Kreativa" title="Logo de Kreativa" width="60" class="footer-logo">
+            <div class="footer-marca-texto">
+                <h3>Kreativa</h3>
+                <p>Tus ideas, nuestra inspiración.</p>
+            </div>
+        </div>
+        <div class="footer-links">
+            <a href="about.html">Sobre Nosotros</a>
+            <a href="mailto:kevin9520@interfajardo.edu">Contacto</a>
+            <a href="#top">Volver arriba</a>
+        </div>
+    </div>
+    <p class="footer-copy">&copy; 2026 Kevin Velez Borges. Todos los derechos reservados.</p>
+    <p class="footer-autor">Universidad Interamericana de Puerto Rico, Recinto de Fajardo – COMP 2051 – <a href="mailto:kevin9520@interfajardo.edu">kevin9520@interfajardo.edu</a></p>
+</footer>
+
+<!-- Scripts -->
+<script src="carrito.js"></script>
+<script src="confirmacion.js"></script>
+</body>
+</html>

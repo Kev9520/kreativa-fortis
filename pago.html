@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pago | Kreativa</title>
+    <meta name="description" content="Paso de pago de tu pedido en Kreativa (simulación, no se hace ningún cobro).">
+    <meta name="author" content="Kevin Velez Borges">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&family=Dancing+Script:wght@600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="psf.css">
+</head>
+
+<body>
+
+<!-- Encabezado: logo, título y menú -->
+<header class="header" id="top">
+        <div class="marca"><img src="images/Kreativa-logo.png" alt="Logo de Kreativa" title="Logo de Kreativa" width="150" class="logo"><p class="titulo-sitio">Kreativa</p></div>
+        <!-- Menú principal -->
+        <nav class="menu">
+            <a href="index.html">Inicio</a>
+            <a href="products.html">Productos</a>
+            <a href="personaliza.html">Personaliza</a>
+            <a href="about.html">Sobre Nosotros</a>
+            <a href="encuesta.html">Encuesta</a>
+            <a href="finaliza-pedido.html" class="menu-carrito">Carrito <span class="carrito-contador" id="carritoContador" hidden>0</span></a>
+        </nav>
+</header>
+
+<!-- Contenido principal -->
+<main class="pedido pedido-ancho">
+
+    <h1>Pago</h1>
+
+    <ol class="pasos">
+        <li class="paso hecho"><span class="paso-numero">✓</span>Carrito</li>
+        <li class="paso hecho"><span class="paso-numero">✓</span>Datos</li>
+        <li class="paso activo"><span class="paso-numero">3</span>Pago</li>
+        <li class="paso"><span class="paso-numero">4</span>Confirmación</li>
+    </ol>
+
+    <div class="checkout-contenido">
+
+        <div class="checkout-principal">
+
+            <!-- Sección: tarjeta-pedido -->
+<section class="tarjeta-pedido">
+                <h2>Enviar a</h2>
+                <div class="formulario-cuerpo">
+                    <div id="datosEnvio"></div>
+                    <a href="datos.html" class="enlace-editar">Cambiar datos</a>
+                </div>
+            </section>
+
+            <form class="tarjeta-pedido" id="formPago" novalidate>
+                <h2>Pago con tarjeta</h2>
+                <p class="aviso-simulacion"><strong>Simulación:</strong> no se hace ningún cobro y no se guarda tu número de tarjeta. Para probar usa 4242 4242 4242 4242, una fecha futura y cualquier código de 3 números.</p>
+                <div class="formulario-cuerpo">
+
+                    <div class="campo">
+                        <label for="nombreTarjeta">Nombre en la tarjeta</label>
+                        <input type="text" id="nombreTarjeta" autocomplete="cc-name">
+                        <p class="campo-error" id="error-nombreTarjeta" hidden></p>
+                    </div>
+
+                    <div class="campo">
+                        <label for="numeroTarjeta">Número de tarjeta</label>
+                        <input type="text" id="numeroTarjeta" inputmode="numeric" maxlength="23" placeholder="1234 5678 9012 3456" autocomplete="cc-number">
+                        <p class="campo-error" id="error-numeroTarjeta" hidden></p>
+                    </div>
+
+                    <div class="campos-fila">
+                        <div class="campo">
+                            <label for="vencimiento">Vencimiento</label>
+                            <input type="text" id="vencimiento" inputmode="numeric" maxlength="5" placeholder="MM/AA" autocomplete="cc-exp">
+                            <p class="campo-error" id="error-vencimiento" hidden></p>
+                        </div>
+                        <div class="campo">
+                            <label for="cvv">Código (CVV)</label>
+                            <input type="text" id="cvv" inputmode="numeric" maxlength="4" placeholder="123" autocomplete="cc-csc">
+                            <p class="campo-error" id="error-cvv" hidden></p>
+                        </div>
+                    </div>
+
+                </div>
+                <div class="formulario-botones">
+                    <a href="datos.html" class="boton">← Volver</a>
+                    <button type="submit" class="boton boton-lleno" id="botonPagar">Pagar</button>
+                </div>
+            </form>
+
+        </div>
+
+        <aside class="tarjeta-pedido checkout-resumen">
+            <h2>Tu pedido</h2>
+            <div id="resumenItems"></div>
+            <div class="resumen-fila">
+                <span>Subtotal</span>
+                <span id="subtotal">$0.00</span>
+            </div>
+            <div class="resumen-fila">
+                <span>Envío</span>
+                <span id="envio">$0.00</span>
+            </div>
+            <div class="resumen-fila resumen-total">
+                <span>Total</span>
+                <span id="total">$0.00</span>
+            </div>
+        </aside>
+
+    </div>
+</main>
+
+<!-- Referencias de la página -->
+<section class="referencias">
+    <h2>Referencias</h2>
+    <ul>
+        <li>Textos: contenido original de Kreativa. Página desarrollada por Kevin Velez Borges.</li>
+        <li>Imágenes y logo: fotografías y diseños propios de Kreativa (Keila), © 2026. Los nombres y logos que aparecen en algunas portadas pertenecen a sus respectivos dueños.</li>
+        <li>Tipografía: Poppins, de <a href="https://fonts.google.com/specimen/Poppins">Google Fonts</a>.</li>
+    </ul>
+</section>
+
+<!-- Pie de página: derechos, autor, institución y correo -->
+<footer>
+    <div class="footer-contenido">
+        <div class="footer-marca">
+            <img src="images/Kreativa-logo.png" alt="Logo de Kreativa" title="Logo de Kreativa" width="60" class="footer-logo">
+            <div class="footer-marca-texto">
+                <h3>Kreativa</h3>
+                <p>Tus ideas, nuestra inspiración.</p>
+            </div>
+        </div>
+        <div class="footer-links">
+            <a href="about.html">Sobre Nosotros</a>
+            <a href="mailto:kevin9520@interfajardo.edu">Contacto</a>
+            <a href="#top">Volver arriba</a>
+        </div>
+    </div>
+    <p class="footer-copy">&copy; 2026 Kevin Velez Borges. Todos los derechos reservados.</p>
+    <p class="footer-autor">Universidad Interamericana de Puerto Rico, Recinto de Fajardo – COMP 2051 – <a href="mailto:kevin9520@interfajardo.edu">kevin9520@interfajardo.edu</a></p>
+</footer>
+
+<!-- Scripts -->
+<script src="carrito.js"></script>
+<script src="pago.js"></script>
+</body>
+</html>
